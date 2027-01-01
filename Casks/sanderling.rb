@@ -1,8 +1,11 @@
 cask "sanderling" do
-  version "0.1.0-preview.30"
-  sha256 "7b11eefcb82a947d5daec4ec26d49d5129addbff0748f66ece28779165b407e6"
+  arch arm: "arm64", intel: "x64"
 
-  url "https://github.com/sanderlingbrowser/sanderling/releases/download/v#{version}/sanderling-#{version}-macos-arm64.dmg"
+  version "0.1.0-preview.31"
+  sha256 arm:   "c15ba7eebdf80a6162e6c8121e23de45baa33da7eb0270dd08fbb4a36db78845",
+         intel: "938b2601e9f48a15f4ebbd08107405f85ed6eb11347e895de53b6a84ac2da29d"
+
+  url "https://github.com/sanderlingbrowser/sanderling/releases/download/v#{version}/sanderling-#{version}-macos-#{arch}.dmg"
   name "Sanderling"
   desc "Web browser written in Rust"
   homepage "https://sanderlingbrowser.com/"
@@ -14,7 +17,6 @@ cask "sanderling" do
   end
 
   auto_updates true
-  depends_on arch: :arm64
   depends_on macos: :monterey
 
   app "Sanderling.app"
