@@ -20,7 +20,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          version=$(tools/latest.sh out)
+          version=$(bash tools/latest.sh out)
           cp out/homebrew/Casks/sanderling.rb Casks/sanderling.rb
           git add Casks
           git diff --cached --quiet && exit 0
