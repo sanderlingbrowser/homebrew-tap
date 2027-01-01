@@ -31,4 +31,3 @@ cask "sanderling" do
     Do not use it for banking, passwords or anything private.
   EOS
 end
-# A line that the update removes.
