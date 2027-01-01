@@ -1,6 +1,6 @@
 cask "sanderling" do
-  version "0.1.0-preview.29"
-  sha256 "614eefb88483ec05335fc486edf324e79e3a92007320df30b9aeccb8f1974516"
+  version "0.1.0-preview.30"
+  sha256 "7b11eefcb82a947d5daec4ec26d49d5129addbff0748f66ece28779165b407e6"
 
   url "https://github.com/sanderlingbrowser/sanderling/releases/download/v#{version}/sanderling-#{version}-macos-arm64.dmg"
   name "Sanderling"
