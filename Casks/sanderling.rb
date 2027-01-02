@@ -1,9 +1,9 @@
 cask "sanderling" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.0-preview.31"
-  sha256 arm:   "c15ba7eebdf80a6162e6c8121e23de45baa33da7eb0270dd08fbb4a36db78845",
-         intel: "938b2601e9f48a15f4ebbd08107405f85ed6eb11347e895de53b6a84ac2da29d"
+  version "0.1.0-preview.32"
+  sha256 arm:   "aa21ffd1a2d560027bdbda7e6356134bfc4a40b57bd912107848ede9389a8e5d",
+         intel: "e44a51d20ecabeae66beb61e34a3743f80da22a33d81201f553d1ae2e1417186"
 
   url "https://github.com/sanderlingbrowser/sanderling/releases/download/v#{version}/sanderling-#{version}-macos-#{arch}.dmg"
   name "Sanderling"
